@@ -1,4 +1,4 @@
-[WIP]# <span style="color:red">CodeLive</span>: Live Collaboration for Thonny
+# [WIP] <span style="color:red">CodeLive</span>: Live Collaboration for Thonny
 
 Thonny is a simple python IDE for beginners supporting a script editor, a shell, and a terminal. It gives starting programmers a simple platform to practice using the language and learn important computer science topics like language and data structures and algorithms.
 
